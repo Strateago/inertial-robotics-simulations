@@ -1,0 +1,5 @@
+__pycache__/
+*.obj
+*.mp4
+roblib.py
+view3dlib.py
